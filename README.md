@@ -47,4 +47,4 @@ yi 1.5 34b<br>
 
 ## No Claude 许可
 
-本分支部分原创源码采用独立许可，见 [适用范围](LICENSE-SCOPE.md) 和 [许可原文](LICENSE-NO-CLAUDE.txt)。其他文件和此前版本的许可不变。
+本版本项目整体采用 [No Claude Copyleft 1.0](LICENSE)。这是基于 GPLv3 的自定义源码可见许可，不是未经修改的 GPLv3。旧版本的既有授权与第三方材料的独立许可不变。
