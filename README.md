@@ -45,6 +45,7 @@ dolphine yi 1.5 34b<br>
 yi 1.5 34b<br>
 
 
-## No Claude 许可
+## 许可证
 
-本版本项目整体采用 [No Claude Copyleft 1.0](LICENSE)。这是基于 GPLv3 的自定义源码可见许可，不是未经修改的 GPLv3。旧版本的既有授权与第三方材料的独立许可不变。
+- [No Claude Copyleft 1.0](LICENSE)：本版本采用的许可。
+- [GPLv3 全文](LICENSE-GPLv3.txt)：由 No Claude 许可第 2 条引用的基础条款，不是本版本可单独选择的另一份授权。
