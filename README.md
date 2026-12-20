@@ -43,3 +43,8 @@ open-vits插件：https://github.com/initialencounter/koishi-plugin-open-vits#re
 强烈推荐(本插件以其为基础测试制作)：Gemma2 27b<br>
 dolphine yi 1.5 34b<br>
 yi 1.5 34b<br>
+
+
+## No Claude 许可
+
+本分支部分原创源码采用独立许可，见 [适用范围](LICENSE-SCOPE.md) 和 [许可原文](LICENSE-NO-CLAUDE.txt)。其他文件和此前版本的许可不变。
